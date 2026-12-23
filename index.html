@@ -102,6 +102,7 @@
  <section id="projetos">
   <h2>Projetos</h2>
   <div>
+   <div class="pair">
    <article class="feat">
     <img src="img/vendai.webp" width="1200" height="675" loading="lazy" alt="Tela de venda do Vendaí, com os produtos à esquerda e o pedido à direita">
     <div>
@@ -124,26 +125,27 @@
      <div class="btns"><a class="btn" href="https://iteach-hackbrasil.vercel.app" target="_blank" rel="noopener">Testar demo</a><a class="btn ghost" href="https://github.com/panicq-dev/hackathon-hackbrasil" target="_blank" rel="noopener">Ver código</a></div>
     </div>
    </article>
+   </div>
    <h3 class="more">Mais projetos</h3>
    <div class="grid3">
     <a class="card" href="https://github.com/panicq-dev/kova" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone Kova"><rect width="100" height="100" fill="#7c3aed"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="56" fill="#fff">K</text></svg></div>
-     <h3>Kova</h3><p>Chat em tempo real inspirado no Discord, com back-end e front-end próprios. Em desenvolvimento.</p><ul class="b"><li>Mensagens privadas e em servidores com SignalR</li><li>Pedidos de amizade: enviar, aceitar e recusar</li><li>Login com JWT e refresh token</li></ul><div class="tags"><span>ASP.NET Core</span><span>SignalR</span><span>PostgreSQL</span><span>Next.js</span><span>TypeScript</span></div></a>
+     <h3>Kova</h3><p>Chat em tempo real inspirado no Discord, com mensagens privadas, servidores e pedidos de amizade. Login com JWT e refresh token. Em desenvolvimento.</p><div class="tags"><span>ASP.NET Core</span><span>SignalR</span><span>PostgreSQL</span><span>Next.js</span><span>TypeScript</span></div></a>
     <a class="card" data-t="picpay" href="https://github.com/panicq-dev/desafio-picpay" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Logo PicPay"><rect width="100" height="100" fill="#11c76f"/><text x="50" y="60" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="26" fill="#fff">PicPay</text></svg></div>
-     <h3>Desafio PicPay</h3><p>API de transferências entre usuários e lojistas, recriada a partir do desafio técnico da empresa.</p><ul class="b"><li>Regras de saldo e de tipo de conta antes de transferir</li><li>Autorizador externo e transação no banco com rollback</li><li>Testes com xUnit e Moq, execução com Docker</li></ul><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>xUnit</span><span>Moq</span><span>Docker</span></div></a>
+     <h3>Desafio PicPay</h3><p>Transferências entre usuários e lojistas, com validação de saldo, autorizador externo e rollback em caso de falha. Testes com xUnit e Moq.</p><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>xUnit</span><span>Moq</span><span>Docker</span></div></a>
     <a class="card" href="https://github.com/panicq-dev/bank-dispatcher" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone BankDispatcher"><rect width="100" height="100" fill="#ff6600"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="38" fill="#fff">MQ</text></svg></div>
-     <h3>BankDispatcher</h3><p>Simulação de transações bancárias processadas de forma assíncrona, com serviços desacoplados por mensageria.</p><ul class="b"><li>API publica o evento e responde 202 Accepted</li><li>Topic Exchange distribui para auditoria e antifraude</li><li>Workers independentes, com confirmação de mensagem (ack)</li></ul><div class="tags"><span>C#</span><span>.NET 10</span><span>RabbitMQ</span><span>Worker Services</span></div></a>
+     <h3>BankDispatcher</h3><p>Transações bancárias processadas de forma assíncrona. A API publica o evento e o RabbitMQ distribui entre auditoria e antifraude.</p><div class="tags"><span>C#</span><span>.NET 10</span><span>RabbitMQ</span><span>Worker Services</span></div></a>
     <a class="card" href="https://github.com/panicq-dev/auth-system" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone Auth System"><rect width="100" height="100" fill="#0f766e"/><rect x="28" y="46" width="44" height="32" rx="6" fill="#fff"/><path d="M36 46V36a14 14 0 0 1 28 0v10" fill="none" stroke="#fff" stroke-width="7"/><circle cx="50" cy="62" r="5" fill="#0f766e"/></svg></div>
-     <h3>Auth System</h3><p>API de autenticação e autorização com foco em segurança de sessão.</p><ul class="b"><li>Access token JWT e rotação de refresh token</li><li>Refresh token guardado como hash e revogado após o uso</li><li>Permissões por papel: User e Admin</li></ul><div class="tags"><span>ASP.NET Core Identity</span><span>JWT</span><span>EF Core</span><span>SQLite</span></div></a>
+     <h3>Auth System</h3><p>Autenticação com JWT e rotação de refresh token, guardado como hash e revogado após o uso. Permissões por papel: User e Admin.</p><div class="tags"><span>ASP.NET Core Identity</span><span>JWT</span><span>EF Core</span><span>SQLite</span></div></a>
     <a class="card" data-t="itau" href="https://github.com/panicq-dev/desafio-itau" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Logo Itaú"><rect width="100" height="100" fill="#ec7000"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" fill="#0a2a5e">itaú</text></svg></div>
-     <h3>Desafio Itaú</h3><p>API REST de transações e estatísticas, recriada a partir do desafio técnico da empresa.</p><ul class="b"><li>Registro de transações e estatísticas do último minuto</li><li>Validação de entrada com respostas 201, 400 e 422</li><li>Regras cobertas por testes xUnit em um repositório complementar</li></ul><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>REST API</span><span>xUnit</span></div></a>
+     <h3>Desafio Itaú</h3><p>API que registra transações e calcula as estatísticas do último minuto. Regras cobertas por testes xUnit em um repositório complementar.</p><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>REST API</span><span>xUnit</span></div></a>
     <a class="card" data-t="jovi" href="https://github.com/panicq-dev/typescript-study-app" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone NoteZ"><rect width="100" height="100" fill="#8b7bff"/><rect x="26" y="24" width="48" height="52" rx="6" fill="#fff"/><rect x="34" y="36" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="48" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="60" width="20" height="5" rx="2.5" fill="#8b7bff"/></svg></div>
-     <h3>NoteZ</h3><p>Aplicativo de estudos feito em equipe para o desafio da JOVI na FIAP.</p><ul class="b"><li>Flashcards e conteúdos organizados por matéria</li><li>Meta diária, sequência de estudos e estatísticas</li><li>Tema claro e escuro</li></ul><div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span></div></a>
+     <h3>NoteZ</h3><p>Aplicativo de estudos feito em equipe para o desafio da JOVI na FIAP, com flashcards por matéria, meta diária e estatísticas.</p><div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span></div></a>
    </div>
    <p class="hint">Passe o mouse sobre o iTeach, o PicPay, o Itaú ou o NoteZ.</p>
   </div>
