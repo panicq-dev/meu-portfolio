@@ -69,7 +69,7 @@
    <div>
     <div class="top"><h3>Engenharia de Software</h3><span>FIAP · Em andamento</span></div>
     <p class="sub">Graduação</p>
-    <p class="muted">Formação com foco em desenvolvimento de software, arquitetura, banco de dados e projetos práticos em equipe, que me levaram a construir os desafios técnicos e o StudyApp.</p>
+    <p class="muted">Formação com foco em desenvolvimento de software, arquitetura, banco de dados e projetos práticos em equipe, que me levaram a construir o iTeach e o NoteZ.</p>
     <div class="tags"><span>Desenvolvimento</span><span>Banco de dados</span><span>Arquitetura</span><span>Projetos em equipe</span></div>
    </div>
   </div>
@@ -79,12 +79,12 @@
   <h2>Habilidades técnicas</h2>
   <div>
    <div class="skills">
-    <div class="sk hl"><h3>Ecossistema .NET</h3><div class="tags"><span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>API RESTful</span><span>Entity Framework Core</span><span>LINQ</span><span>JWT</span><span>Authentication</span><span>Authorization</span></div></div>
+    <div class="sk hl"><h3>Ecossistema .NET</h3><div class="tags"><span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>API RESTful</span><span>Entity Framework Core</span><span>LINQ</span><span>JWT</span><span>Authentication</span><span>Authorization</span><span>SignalR</span><span>RabbitMQ</span></div></div>
     <div class="sk"><h3>Arquitetura e boas práticas</h3><div class="tags"><span>POO</span><span>SOLID</span><span>Clean Architecture</span><span>Injeção de dependência</span><span>Separação de responsabilidades</span></div></div>
     <div class="sk"><h3>Qualidade e entrega</h3><div class="tags"><span>xUnit</span><span>Moq</span><span>Testes unitários</span><span>Docker</span><span>Git</span><span>GitHub</span><span>Linux</span></div></div>
-    <div class="sk"><h3>Dados</h3><div class="tags"><span>SQL</span><span>MySQL</span><span>SQLite</span><span>Entity Framework Core</span><span>Power BI</span></div></div>
+    <div class="sk"><h3>Dados</h3><div class="tags"><span>SQL</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Entity Framework Core</span><span>Power BI</span></div></div>
     <div class="sk"><h3>Nuvem</h3><div class="tags"><span>AWS</span><span>Conceitos iniciais de nuvem</span><span>Cloud computing</span></div></div>
-    <div class="sk languages"><h3>Outras linguagens</h3><div class="tags"><span>Kotlin</span><span>Java</span><span>Python</span><span>JavaScript</span></div></div>
+    <div class="sk languages"><h3>Outras linguagens</h3><div class="tags"><span>Kotlin</span><span>Java</span><span>Python</span><span>JavaScript</span><span>TypeScript</span></div></div>
    </div>
    <div class="arch">
     <h3>Como eu organizaria</h3><p class="key">Arquitetura em camadas e as competências de cada uma.</p>
@@ -100,20 +100,52 @@
  </section>
 
  <section id="projetos">
-  <h2>Projetos principais</h2>
+  <h2>Projetos</h2>
   <div>
+   <article class="feat">
+    <img src="img/vendai.webp" width="1200" height="675" loading="lazy" alt="Tela de venda do Vendaí, com os produtos à esquerda e o pedido à direita">
+    <div>
+     <p class="sub">Aplicação desktop · C# e .NET 10</p>
+     <h3>Vendaí</h3>
+     <p class="muted">Sistema de vendas para lojas pequenas, como açaiterias e lanchonetes. Reúne caixa, pedidos e clientes, e atende pelo WhatsApp com um robô que anota os pedidos.</p>
+     <ul class="b"><li>Funciona no computador da loja, sem servidor e sem depender da internet para vender</li><li>Robô em um processo Node.js separado: se ele cair, a loja continua vendendo</li><li>Conversas cifradas com AES-256-GCM e preço sempre recalculado a partir do cardápio</li><li>Testes com xUnit e node:test, com integração contínua no GitHub Actions</li></ul>
+     <div class="tags"><span>C#</span><span>.NET 10</span><span>WPF</span><span>EF Core</span><span>SQLite</span><span>Node.js</span><span>xUnit</span><span>GitHub Actions</span></div>
+     <div class="btns"><a class="btn" href="https://github.com/panicq-dev/vendai" target="_blank" rel="noopener">Ver código</a></div>
+    </div>
+   </article>
+   <article class="feat" data-t="iteach">
+    <img src="img/iteach.webp" width="1200" height="750" loading="lazy" alt="Página inicial do iTeach, com um exemplo de diagnóstico do erro de um aluno">
+    <div>
+     <p class="sub">Finalista do HackBrasil 2026 · Projeto em equipe</p>
+     <h3>iTeach</h3>
+     <p class="muted">Plataforma que gera avaliações de Matemática com IA e investiga por que o aluno errou, não só o que ele errou. O professor recebe as lacunas por turma, aluno e questão.</p>
+     <ul class="b"><li>Diagnóstico adaptativo que roda no servidor, sem chamar a IA durante a prova</li><li>Pré-requisitos ligados às 247 habilidades de Matemática da BNCC</li><li>Regras de negócio com testes unitários (Vitest) e de mutação (Stryker)</li></ul>
+     <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Groq</span><span>Vitest</span></div>
+     <div class="btns"><a class="btn" href="https://iteach-hackbrasil.vercel.app" target="_blank" rel="noopener">Testar demo</a><a class="btn ghost" href="https://github.com/panicq-dev/hackathon-hackbrasil" target="_blank" rel="noopener">Ver código</a></div>
+    </div>
+   </article>
+   <h3 class="more">Mais projetos</h3>
    <div class="grid3">
-    <a class="card" data-t="itau" href="https://github.com/panicq-dev/desafio-itau" target="_blank" rel="noopener"><span class="go">↗</span>
-     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Logo Itaú"><rect width="100" height="100" fill="#ec7000"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" fill="#0a2a5e">itaú</text></svg></div>
-     <h3>Desafio Itaú</h3><p>API em C# e ASP.NET Core com arquitetura limpa e testes unitários (xUnit e Moq) validando as regras de domínio.</p><ul class="b"><li>Endpoints para registrar transações e consultar estatísticas</li><li>Validação de entrada com status codes HTTP adequados</li><li>Regras de domínio protegidas por testes xUnit e Moq</li></ul><div class="tags"><span>ASP.NET Core</span><span>xUnit</span><span>Moq</span></div></a>
+    <a class="card" href="https://github.com/panicq-dev/kova" target="_blank" rel="noopener"><span class="go">↗</span>
+     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone Kova"><rect width="100" height="100" fill="#7c3aed"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="56" fill="#fff">K</text></svg></div>
+     <h3>Kova</h3><p>Chat em tempo real inspirado no Discord, com back-end e front-end próprios. Em desenvolvimento.</p><ul class="b"><li>Mensagens privadas e em servidores com SignalR</li><li>Pedidos de amizade: enviar, aceitar e recusar</li><li>Login com JWT e refresh token</li></ul><div class="tags"><span>ASP.NET Core</span><span>SignalR</span><span>PostgreSQL</span><span>Next.js</span><span>TypeScript</span></div></a>
     <a class="card" data-t="picpay" href="https://github.com/panicq-dev/desafio-picpay" target="_blank" rel="noopener"><span class="go">↗</span>
      <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Logo PicPay"><rect width="100" height="100" fill="#11c76f"/><text x="50" y="60" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="26" fill="#fff">PicPay</text></svg></div>
-     <h3>Desafio PicPay</h3><p>API em C# e .NET para transferências entre usuários e lojistas, com validação de saldo e notificações, testes unitários e execução em Docker.</p><ul class="b"><li>Transferências entre usuários comuns e lojistas</li><li>Validação de saldo, autorização externa e notificação</li><li>Testes unitários e aplicação containerizada com Docker</li></ul><div class="tags"><span>C#</span><span>.NET</span><span>REST API</span><span>Docker</span><span>Testes unitários</span></div></a>
-    <a class="card" data-t="jovi" href="https://github.com/panicq-dev/challenge-study-app-jovi" target="_blank" rel="noopener"><span class="go">↗</span>
-     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone StudyApp"><rect width="100" height="100" fill="#8b7bff"/><rect x="26" y="24" width="48" height="52" rx="6" fill="#fff"/><rect x="34" y="36" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="48" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="60" width="20" height="5" rx="2.5" fill="#8b7bff"/></svg></div>
-     <h3>StudyApp</h3><p>App completo para a JOVI Mobile que transforma fotos de documentos em flashcards, resumos e exercícios.</p><ul class="b"><li>Captura de documentos pela câmera com CameraX</li><li>Geração automática de flashcards, resumos e exercícios</li><li>Conteúdo organizado por pastas e matérias</li></ul><div class="tags"><span>React Native</span><span>Expo Go</span><span>Jetpack Compose</span><span>Ktor</span></div></a>
+     <h3>Desafio PicPay</h3><p>API de transferências entre usuários e lojistas, recriada a partir do desafio técnico da empresa.</p><ul class="b"><li>Regras de saldo e de tipo de conta antes de transferir</li><li>Autorizador externo e transação no banco com rollback</li><li>Testes com xUnit e Moq, execução com Docker</li></ul><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>EF Core</span><span>xUnit</span><span>Moq</span><span>Docker</span></div></a>
+    <a class="card" href="https://github.com/panicq-dev/bank-dispatcher" target="_blank" rel="noopener"><span class="go">↗</span>
+     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone BankDispatcher"><rect width="100" height="100" fill="#ff6600"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="38" fill="#fff">MQ</text></svg></div>
+     <h3>BankDispatcher</h3><p>Simulação de transações bancárias processadas de forma assíncrona, com serviços desacoplados por mensageria.</p><ul class="b"><li>API publica o evento e responde 202 Accepted</li><li>Topic Exchange distribui para auditoria e antifraude</li><li>Workers independentes, com confirmação de mensagem (ack)</li></ul><div class="tags"><span>C#</span><span>.NET 10</span><span>RabbitMQ</span><span>Worker Services</span></div></a>
+    <a class="card" href="https://github.com/panicq-dev/auth-system" target="_blank" rel="noopener"><span class="go">↗</span>
+     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone Auth System"><rect width="100" height="100" fill="#0f766e"/><rect x="28" y="46" width="44" height="32" rx="6" fill="#fff"/><path d="M36 46V36a14 14 0 0 1 28 0v10" fill="none" stroke="#fff" stroke-width="7"/><circle cx="50" cy="62" r="5" fill="#0f766e"/></svg></div>
+     <h3>Auth System</h3><p>API de autenticação e autorização com foco em segurança de sessão.</p><ul class="b"><li>Access token JWT e rotação de refresh token</li><li>Refresh token guardado como hash e revogado após o uso</li><li>Permissões por papel: User e Admin</li></ul><div class="tags"><span>ASP.NET Core Identity</span><span>JWT</span><span>EF Core</span><span>SQLite</span></div></a>
+    <a class="card" data-t="itau" href="https://github.com/panicq-dev/desafio-itau" target="_blank" rel="noopener"><span class="go">↗</span>
+     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Logo Itaú"><rect width="100" height="100" fill="#ec7000"/><text x="50" y="62" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" fill="#0a2a5e">itaú</text></svg></div>
+     <h3>Desafio Itaú</h3><p>API REST de transações e estatísticas, recriada a partir do desafio técnico da empresa.</p><ul class="b"><li>Registro de transações e estatísticas do último minuto</li><li>Validação de entrada com respostas 201, 400 e 422</li><li>Regras cobertas por testes xUnit em um repositório complementar</li></ul><div class="tags"><span>C#</span><span>ASP.NET Core</span><span>REST API</span><span>xUnit</span></div></a>
+    <a class="card" data-t="jovi" href="https://github.com/panicq-dev/typescript-study-app" target="_blank" rel="noopener"><span class="go">↗</span>
+     <div class="logo"><svg viewBox="0 0 100 100" role="img" aria-label="Ícone NoteZ"><rect width="100" height="100" fill="#8b7bff"/><rect x="26" y="24" width="48" height="52" rx="6" fill="#fff"/><rect x="34" y="36" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="48" width="32" height="5" rx="2.5" fill="#8b7bff"/><rect x="34" y="60" width="20" height="5" rx="2.5" fill="#8b7bff"/></svg></div>
+     <h3>NoteZ</h3><p>Aplicativo de estudos feito em equipe para o desafio da JOVI na FIAP.</p><ul class="b"><li>Flashcards e conteúdos organizados por matéria</li><li>Meta diária, sequência de estudos e estatísticas</li><li>Tema claro e escuro</li></ul><div class="tags"><span>React Native</span><span>Expo</span><span>TypeScript</span></div></a>
    </div>
-   <p class="hint">Passe o mouse sobre o Itaú, o PicPay ou o StudyApp.</p>
+   <p class="hint">Passe o mouse sobre o iTeach, o PicPay, o Itaú ou o NoteZ.</p>
   </div>
  </section>
 
